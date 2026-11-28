@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#ffffff">
+  <title>Слово — вивчай мови щодня</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="app-shell">
+    <header class="topbar">
+      <button class="icon-button back-button" id="backButton" aria-label="Назад" hidden>←</button>
+      <a class="brand" href="#" id="brandButton" aria-label="На головну">
+        <span class="brand-mark">сл</span>
+        <span>слово<span class="brand-dot">.</span></span>
+      </a>
+      <button class="icon-button forward-button" id="forwardButton" aria-label="Далі" hidden>→</button>
+      <div class="top-actions">
+        <button class="course-chip" id="courseChip" hidden></button>
+        <div class="language-switch" id="languageSwitch" role="group" aria-label="Мова інтерфейсу">
+          <button type="button" data-ui-lang="uk" aria-label="Українська мова інтерфейсу">🇺🇦</button>
+          <button type="button" data-ui-lang="en" aria-label="English interface">🇬🇧</button>
+        </div>
+      </div>
+    </header>
+
+    <main id="app" tabindex="-1"></main>
+
+    <footer class="ad-bar" id="adBar">
+      <button class="ad-action" id="adAction" data-i18n="ad">Реклама</button>
+    </footer>
+  </div>
+  <div id="modalRoot" aria-live="polite" aria-atomic="true"></div>
+  <script src="script.js"></script>
+</body>
+</html>
